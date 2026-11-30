@@ -30,3 +30,16 @@
     margin-top: 24px;
     font-size: 32px;
 }
+
+@media screen and (min-width: 1024px){
+  .card {
+    width: 588px;
+    height: 308px;
+  }
+  .card section h3 {
+    font-size: 48px;
+  }
+  .card section span {
+    font-size: 40px;
+  }
+}
