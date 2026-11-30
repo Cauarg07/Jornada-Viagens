@@ -7,7 +7,7 @@
     padding: 24px 16px;
     border-radius: 16px;
     text-align: center;
-    background-color: aqua;
+    background-color: rgb(0, 0, 0);
 }
 /* zerando o que o header do card pegou do header da página */
 .card header {
@@ -23,7 +23,7 @@
 .card section h3 {
     font-size: 40px;
     font-weight: var(--tittle-weight);
-    margin: 8px 0 0;
+    margin: 8px 0 24px;
 }
 .card section span {
     display: inline-block;
