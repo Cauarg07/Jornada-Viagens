@@ -40,4 +40,45 @@ button {
 
 body {
   font-family: "Montserrat";
+  color: var(--text-first-color);
+}
+
+.section-tittle h2 {
+  font-size: 28px;
+  font-weight: var(--tittle-weight);
+  text-align: center;
+  margin: 0;
+}
+
+.section-tittle hr {
+  width: 180px;
+  height: 4px;
+  background-color: var(--second-color);
+  border: none;
+  margin: 16px auto 32px ;
+}
+
+.buttom {
+  display: inline-block;
+  width: 280px;
+  height: 64px;
+  color: var(--text-second-color);
+  font-weight: var(--text-weight);
+  font-size: 20px;
+  background-color: var(--second-color);
+  border-radius: 8px;
+  text-decoration: none;
+  line-height: 64px;
+}
+
+@media screen and (min-width: 768px){
+  .section-tittle h2 {
+  font-size: 32px;
+}
+}
+
+@media screen and (min-width: 1024px){
+  .buttom:hover{
+    background-color: var(--first-color);
+  }
 }

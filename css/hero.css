@@ -30,10 +30,9 @@
 @media screen and (min-width: 1024px) {
     .hero-img {
     height: 660px;
-    background: url(../img/hero-desktop.png) no-repeat;
-    background-size: cover;
+    background: url(../img/hero-desktop.png) no-repeat center center;
+    background-size: cover; 
 }
-
     .hero h2 {
     padding: 88px 120px;
     font-size: 32px;
