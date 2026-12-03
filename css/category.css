@@ -13,8 +13,40 @@
     margin-top: 32px;
 }
 
+.cards-categoria {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .busque-categoria {
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+.section-tittle.categoria-tittle {
+    margin-top: 88px;
+    width: 200px;
+}
+
+@media screen and (min-width: 768px) {
+    .cards-categoria {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .categoria {
+        width: 230px;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .categoria {
+        width: 312px;
+    }
 }
