@@ -43,14 +43,14 @@ body {
   color: var(--text-first-color);
 }
 
-.section-tittle h2 {
+.section-title h2 {
   font-size: 28px;
   font-weight: var(--tittle-weight);
   text-align: center;
   margin: 0;
 }
 
-.section-tittle hr {
+.section-title hr {
   width: 180px;
   height: 4px;
   background-color: var(--second-color);
