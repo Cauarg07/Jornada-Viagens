@@ -2,61 +2,36 @@
     padding: 0 24px;
 }
 
-.tokyo {
+/* zrando o header dos itens */
+.destination .item header {
+    display: block;
+    background-color: transparent;
+    position: static;
+    padding: 0;
+}
+
+/* Estilização dos itens de destino */
+.item {
     margin-bottom: 40px;
 }
 
-.tokyo img {
-    width: 312px;
-    height: 360px;
-    display: block;
-    margin: 0 auto;
-}
-
-.tokyo h3 {
+.item h4 {
     font-size: 28px;
 }
 
-.tokyo p {
+.item p {
     font-size: 20px;
     line-height: 24px;
     margin-bottom: 24px;
 
 }
 
-.tokyo a {
+.item a {
     display: block;
     text-align: center;
     margin: 0 auto;
 }
 
-.osaka {
-    margin-bottom: 40px;
-}
-
-.osaka img {
-    width: 312px;
-    height: 360px;
-    display: block;
-    margin: 0 auto;
-}
-
-.osaka h3 {
-    font-size: 28px;
-}
-
-.osaka p {
-    font-size: 20px;
-    line-height: 24px;
-    margin-bottom: 24px;
-
-}
-
-.osaka a {
-    display: block;
-    text-align: center;
-    margin: 0 auto;
-}
 
 @media screen and (min-width: 768px) {
     
