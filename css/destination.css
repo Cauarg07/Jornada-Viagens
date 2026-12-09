@@ -16,7 +16,8 @@
 }
 
 .item-img {
-    width: 312px;
+    width: 100%;
+    max-width: 380px;
     height: 360px;
     background: url(../img/Tokyo-mobile.jpg) no-repeat center center;
     background-size: cover;
@@ -25,12 +26,7 @@
 }   
 
 .item-img.osaka {
-    width: 312px;
-    height: 360px;
     background: url(../img/Osaka-mobile.jpg) no-repeat center center;
-    background-size: cover;
-    display: block;
-    margin: 0 auto;
 }  
 
 .item h4 {
@@ -56,13 +52,11 @@
         padding: 0 60px;
     }
     .item-img {
-    width: 648px;
+    max-width: 648px;
     height: 452px;
     background: url(../img/Tokyo-tablet-desktop.jpg) no-repeat center center;
     }   
     .item-img.osaka {
-    width: 648px;
-    height: 452px;
     background: url(../img/Osaka-tablet-desktop.jpg) no-repeat center center;
     }   
     .item a {
@@ -74,36 +68,33 @@
     .destination {
         display: flex;
         flex-direction: row;
-        justify-content: space-between;
+        gap: 24px;
     }
     .item-img {
         height: 390px;
-        width: 440px;
+        max-width: 580px;
         margin: 0;
     }
-    .item p {
-        width: 440px;
-    }
-    .item-img.osaka {
-        height: 390px;
-        width: 440px;
-        margin: 0;
+    .item {
+        flex: 1;
     }
 }
 
 @media screen and (min-width: 1440px) {
     .destination {
-        padding: 0 120px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0
     }
     .item-img {
         height: 452px;
-        width: 588px;
+        max-width: 588px;
     }
-    .item-img.osaka {
-        height: 452px;
-        width: 588px;
     }
-    .item p {
-        width: 452px;
+
+@media screen and (min-width: 1920px) {
+    .item-img {
+        max-width: 588px;
     }
+
 }
