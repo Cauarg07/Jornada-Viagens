@@ -37,19 +37,20 @@ button {
   padding: 0;
   box-sizing: border-box;
 }
-
 body {
   font-family: "Montserrat";
   color: var(--text-first-color);
 }
-
+.section-title {
+  width: 280px;
+  margin: 0 auto;
+}
 .section-title h2 {
   font-size: 28px;
   font-weight: var(--tittle-weight);
   text-align: center;
   margin: 0;
 }
-
 .section-title hr {
   width: 180px;
   height: 4px;
@@ -57,10 +58,9 @@ body {
   border: none;
   margin: 16px auto 32px ;
 }
-
-.buttom {
+.button {
   display: inline-block;
-  width: 280px;
+  min-width: 280px;
   height: 64px;
   color: var(--text-second-color);
   font-weight: var(--text-weight);
@@ -69,6 +69,7 @@ body {
   border-radius: 8px;
   text-decoration: none;
   line-height: 64px;
+  text-align: center;
 }
 
 @media screen and (min-width: 768px){

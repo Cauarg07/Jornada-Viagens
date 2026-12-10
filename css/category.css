@@ -11,6 +11,7 @@
     padding: 20px 16px;
     border-radius: 8px;
     text-align: center;
+    margin-bottom: 88px;
 }
 
 .categoria .single-line {
@@ -41,14 +42,8 @@
     margin-top: 88px;
 }
 
-.section-tittle.categoria-tittle {
-    margin-top: 88px;
-    width: 200px;
-}
-
-
 @media screen and (min-width: 768px) {
-    .categoria .section-title {
+    .section-title {
     width: 100%;
 }
     .cards-categoria {
