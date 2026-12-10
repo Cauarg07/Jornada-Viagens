@@ -40,10 +40,10 @@
 
 }
 
-.item a {
-    text-align: center;
+.item .button {
     display: block;
     margin: 0 auto;
+    width: 100%;
 }
 
 
@@ -59,7 +59,8 @@
     .item-img.osaka {
     background: url(../img/Osaka-tablet-desktop.jpg) no-repeat center center;
     }   
-    .item a {
+    .item .button {
+        width: 280px;
         margin: 0;
     }   
 }
