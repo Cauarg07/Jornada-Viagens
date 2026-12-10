@@ -41,6 +41,10 @@ body {
   font-family: "Montserrat";
   color: var(--text-first-color);
 }
+.section-title {
+  width: 280px;
+  margin: 0 auto;
+}
 .section-title h2 {
   font-size: 28px;
   font-weight: var(--tittle-weight);
@@ -56,7 +60,7 @@ body {
 }
 .button {
   display: inline-block;
-  min-width: 377px;
+  min-width: 280px;
   height: 64px;
   color: var(--text-second-color);
   font-weight: var(--text-weight);

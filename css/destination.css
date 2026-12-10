@@ -2,7 +2,12 @@
     padding: 0 24px;
 }
 
-/* zrando o header dos itens */
+/* .section-title.destination-title {
+    width: 280px;
+    margin: 0 auto;
+} */
+
+/* zerando o header dos itens */
 .destination .item header {
     display: block;
     background-color: transparent;
@@ -17,7 +22,7 @@
 
 .item-img {
     width: 100%;
-    max-width: 380px;
+    /* max-width: 380px; */
     height: 360px;
     background: url(../img/Tokyo-mobile.jpg) no-repeat center center;
     background-size: cover;
@@ -78,6 +83,9 @@
     }
     .item {
         flex: 1;
+    }
+    .section-title.destination-title {
+        width: 100%;
     }
 }
 
