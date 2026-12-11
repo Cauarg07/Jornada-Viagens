@@ -41,6 +41,17 @@ body {
   font-family: "Montserrat";
   color: var(--text-first-color);
 }
+
+.content-title{
+    font-size: 28px;
+    font-weight: var(--tittle-weight);
+}
+
+.content-text{
+    font-size: 20px;
+    font-weight: var(--text-weight);
+}
+
 .section-title {
   width: 280px;
   margin: 0 auto;

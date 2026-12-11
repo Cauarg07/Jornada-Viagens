@@ -34,15 +34,12 @@
     background: url(../img/Osaka-mobile.jpg) no-repeat center center;
 }  
 
-.item h4 {
+.item .content-title {
     font-size: 28px;
 }
 
-.item p {
-    font-size: 20px;
-    line-height: 24px;
+.item .content-text {
     margin-bottom: 24px;
-
 }
 
 .item .button {
@@ -74,6 +71,7 @@
     .destination {
         display: flex;
         flex-direction: row;
+        flex-wrap: wrap;
         gap: 24px;
     }
     .item-img {
