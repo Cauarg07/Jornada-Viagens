@@ -9,3 +9,30 @@
 .payment .content-text {
     margin-bottom: 24px;
 }
+
+.payment-img {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 20px;
+    height: 460px;
+}
+
+.payment .payment-img .payment-img-bag {
+    background: url(../img/mala-mobile.png) no-repeat;
+    background-size: cover;
+}
+
+.payment .payment-img .payment-img-passport {
+    background: url(../img/passaporte-mobile.png) no-repeat;
+    background-size: cover;
+}
+
+.payment .payment-img .payment-img-bridge {
+    background: url(../img/ponte-mobile.png) no-repeat;
+    background-size: cover;
+}
+
+.payment .payment-img .payment-img-bridge.span2 {
+    grid-column: span 2;
+}
