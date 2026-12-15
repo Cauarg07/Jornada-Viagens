@@ -1,0 +1,91 @@
+.payment {
+    padding: 0 24px;
+}
+
+.payment .section-title {
+    margin-top: 88px;
+}
+
+.payment .content-text {
+    margin-bottom: 24px;
+}
+
+.payment .payment-img {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 20px;
+    height: 460px;
+    width: 100%;
+}
+
+.payment .payment-img .payment-img-bag {
+    background: url(../img/mala-mobile.png) no-repeat;
+    background-size: cover;
+}
+
+.payment .payment-img .payment-img-passport {
+    background: url(../img/passaporte-mobile.png) no-repeat;
+    background-size: cover;
+}
+
+.payment .payment-img .payment-img-bridge {
+    background: url(../img/ponte-mobile.png) no-repeat;
+    background-size: cover;
+}
+
+.payment .payment-img .payment-img-bridge.span2 {
+    grid-column: span 2;
+}
+
+@media screen and (min-width: 768px) {
+    .payment{
+        padding: 0 60px;
+    }
+    .payment .payment-img .payment-img-bag {
+    background: url(../img/mala-tablet.png) no-repeat;
+    background-size: cover;
+}
+
+.payment .payment-img .payment-img-passport {
+    background: url(../img/passaporte-tablet.png) no-repeat;
+    background-size: cover;
+}
+
+.payment .payment-img .payment-img-bridge {
+    background: url(../img/ponte-tablet.png) no-repeat;
+    background-size: cover;
+}
+}
+
+@media screen and (min-width: 1024px) {
+    .payment .content-container {
+    display: flex;
+    gap: 24px;
+    }
+    .payment .payment-img {
+        width: 790px;
+    }
+    .payment .payment-content {
+        width: 384px;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .payment {
+        padding: 0 120px;
+    }
+    .payment .payment-img {
+        width: 790px;
+    }
+    .payment .payment-content {
+        width: 384px;
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .payment{
+        padding: 0 680px;
+        width: 1200px;
+    }
+}
